@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Lock Screen Calendar &amp; To-Do privacy policy | Tidyowl</title>
-<meta name="description" content="Privacy policy for the Lock Screen Calendar &amp; To-Do Android app by Tidyowl.">
+<title>Lock Screen Calendar &amp; To-Do privacy policy | Napdrake</title>
+<meta name="description" content="Privacy policy for the Lock Screen Calendar &amp; To-Do Android app by Napdrake.">
 <link rel="canonical" href="https://tidyowl.github.io/privacy/lockscreen-calendar/">
-<link rel="icon" href="/assets/tidyowl-mark.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/napdrake-mark-small.svg" type="image/svg+xml">
 <style>
-:root{--bg:#fbfaf8;--fg:#1f1c1a;--muted:#5f5953;--card:#ffffff;--line:#e6e0d9;--accent:#3a3f9e;--chip:#f3ede6}
-@media (prefers-color-scheme:dark){:root{--bg:#151312;--fg:#f1ede8;--muted:#aba49c;--card:#1e1b19;--line:#332f2b;--accent:#f5d547;--chip:#2a2623}}
+:root{--bg:#fbfaf8;--fg:#1f1c1a;--muted:#5f5953;--card:#ffffff;--line:#e6e0d9;--accent:#0d4a43;--chip:#f3ede6}
+@media (prefers-color-scheme:dark){:root{--bg:#151312;--fg:#f1ede8;--muted:#aba49c;--card:#1e1b19;--line:#332f2b;--accent:#83e4b9;--chip:#2a2623}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
@@ -42,17 +42,28 @@ code{font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:
 .platform>p:last-child,.platform>ul:last-child{margin-bottom:0}
 .plabel{margin:0 0 .15em;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+/* Màu và font Napdrake cho các trang ngoài trang chủ (privacy, /games/, 404). build.py của app_studio và game_studio
+   nối file này vào sau CSS chung. Giá trị lấy từ studio/brand/napdrake/DESIGN.md. Màu link: accent trong brands.json. */
+@font-face{font-family:Gabarito;src:url(/assets/Gabarito-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--bg:#fbfaf0;--fg:#0e2e29;--muted:#4c655f;--card:#ffffff;--line:#dde3d6;--chip:#eef0e2}
+@media (prefers-color-scheme:dark){:root{--bg:#0a2b27;--fg:#f8f5dc;--muted:#a9c7bc;--card:#113d37;--line:#1f4f48;--chip:#113d37}}
+h1,h2,h3,.brand,.top nav{font-family:Gabarito,system-ui,sans-serif}
+h1{font-weight:800;letter-spacing:-.015em}
+h2,h3{font-weight:700}
+.brand{font-weight:800;font-size:1.3rem}
+.top nav{font-weight:600}
+@media (max-width:480px){.top nav{margin-left:-16px}}
 </style>
 </head>
 <body>
 <main>
 <div class="top">
-<a class="brand" href="/"><img src="/assets/tidyowl-mark.svg" alt="" width="36" height="36"><span>Tidyowl</span></a>
-<nav><a href="/">Apps</a><a href="https://tidyowl.github.io/games/">Games</a><a href="/privacy/">Privacy</a></nav>
+<a class="brand" href="/"><img src="/assets/napdrake-mark-small.svg" alt="" width="36" height="36"><span>Napdrake</span></a>
+<nav><a href="/">Home</a><a href="/#games">Games</a><a href="/privacy/">Privacy</a></nav>
 </div>
 <h1>Lock Screen Calendar &amp; To-Do privacy policy</h1>
 <p class="muted">Effective date: December 7, 2026</p>
-<p>This policy explains what information the Android app <strong>Lock Screen Calendar &amp; To-Do</strong> (“the app”) accesses, collects, uses and shares. The app is made by <strong>Tidyowl</strong> (“we”, “us”), the developer shown on its Google Play page. Contact for privacy questions: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a>.</p>
+<p>This policy explains what information the Android app <strong>Lock Screen Calendar &amp; To-Do</strong> (“the app”) accesses, collects, uses and shares. The app is made by <strong>Napdrake</strong>, formerly TidyOwl (“we”, “us”), the developer shown on its Google Play page. Contact for privacy questions: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a>.</p>
 
 <div class="summary">
 <p><strong>In short</strong></p>
@@ -124,8 +135,8 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 <p>If we change this policy, we'll update this page and the effective date at the top. If a change affects how your data is handled in a significant way, we'll also mention it in the app's release notes on Google Play.</p>
 
 <h2>9. Contact</h2>
-<p>Tidyowl: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a></p>
-<footer>© 2026 Tidyowl. Contact: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a></footer>
+<p>Napdrake: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a></p>
+<footer>© 2026 Napdrake. Contact: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a></footer>
 </main>
 </body>
 </html>

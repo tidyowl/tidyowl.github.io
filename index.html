@@ -1,193 +1,55 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<title>Tidyowl: Android and iOS apps and puzzle games</title>
-<meta name="description" content="Tidy little tools for Android that each do one job well and work offline.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+<title>Napdrake: small apps and games that work offline</title><meta name="description" content="Small apps and games for your phone that let you take it easy. Each one does one thing well and works offline.">
 <link rel="canonical" href="https://tidyowl.github.io/">
-<link rel="icon" href="/assets/tidyowl-mark.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/napdrake-mark-small.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/Gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#0D4A43">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Napdrake"><meta property="og:url" content="https://tidyowl.github.io/">
+<meta property="og:title" content="Napdrake: small apps and games that work offline"><meta property="og:description" content="Small apps and games for your phone that let you take it easy. Each one does one thing well and works offline.">
+<meta property="og:image" content="https://tidyowl.github.io/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Napdrake: a small green dragon asleep, dreaming of a gold coin"><meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--bg:#fbfaf8;--fg:#1f1c1a;--muted:#5f5953;--card:#ffffff;--line:#e6e0d9;--accent:#3a3f9e;--chip:#f3ede6}
-@media (prefers-color-scheme:dark){:root{--bg:#151312;--fg:#f1ede8;--muted:#aba49c;--card:#1e1b19;--line:#332f2b;--accent:#f5d547;--chip:#2a2623}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-main{max-width:720px;margin:0 auto;padding:28px 16px 64px}
-a{color:var(--accent);text-underline-offset:2px}
-a:hover{text-decoration-thickness:2px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none}
-.brand img{width:36px;height:36px;border-radius:9px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
-.top nav a{margin-left:16px;font-size:.95rem}
-h1{font-size:2rem;line-height:1.2;margin:.2em 0 .4em}
-h2{font-size:1.2rem;line-height:1.3;margin:2em 0 .5em}
-h3{font-size:1.02rem;margin:1.4em 0 .3em}
-p,ul{margin:.6em 0}
-ul{padding-left:1.3em}
-li{margin:.3em 0}
-.lead{font-size:1.12rem;color:var(--muted)}
-.muted{color:var(--muted);font-size:.93rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
-.card h3{margin:0 0 .2em}
-.card p{margin:.3em 0}
-.chip{display:inline-block;background:var(--chip);border-radius:999px;padding:1px 10px;font-size:.85rem;color:var(--muted)}
-.summary{background:var(--chip);border-radius:14px;padding:12px 18px;margin:18px 0}
-.missing{background:#ffd76a;color:#3d2a00;padding:0 4px;border-radius:4px;font-weight:600}
-code{font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--chip);padding:1px 5px;border-radius:5px}
-.badges{margin:.1em 0 .4em}
-.badge{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:0 8px;margin-right:6px;font-size:.8rem;font-weight:600;color:var(--muted)}
-.platform{border-left:3px solid var(--line);padding:2px 0 2px 14px;margin:14px 0}
-.platform>p:last-child,.platform>ul:last-child{margin-bottom:0}
-.plabel{margin:0 0 .15em;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-</style>
-</head>
-<body>
-<main>
-<div class="top">
-<a class="brand" href="/"><img src="/assets/tidyowl-mark.svg" alt="" width="36" height="36"><span>Tidyowl</span></a>
-<nav><a href="/">Apps</a><a href="https://tidyowl.github.io/games/">Games</a><a href="/privacy/">Privacy</a></nav>
-</div>
-<h1>Tidyowl</h1>
-<p class="lead">Tidy little tools for Android that each do one job well and work offline.</p>
-<p>Each app does one job well. Ads appear only when you choose to watch a short video for an extra, and the main features work without one.</p>
-<h2>Our apps</h2>
-<div class="card">
-<h3>Business Board</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A property-trading dice board game. Play the computer or 2 to 4 friends on one phone, offline, with dice statistics for every player.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.tidyowl.business.board.game">Get it on Google Play</a> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/business-board/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Reaction Time</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>Measure your reaction time to the millisecond with 8 short tests, from a color change to start lights and word-versus-color, and beat your own records. Works offline.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.tidyowl.reaction.time">Get it on Google Play</a> · <a href="/privacy/reaction-time/">Privacy policy</a></p>
-</div><div class="card">
-<h3>President Card Game - Daifugo</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>Play Daifugo (President) offline against 3 computer players, with truly random deals and house rules you can switch on or off.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.tidyowl.daifugo.president.card">Get it on Google Play</a> · <a href="/privacy/daifugo/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Symptom Tracker &amp; Pain Diary</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A private symptom and pain diary. Log how you feel in seconds, see your weeks on a calendar and chart, and share a PDF report with your doctor. No account, works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/symptom-tracker/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Cube Timer: Speedcube Scramble</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>A speedcube timer with scrambles: touch anywhere to start and stop, log every solve, and track your best, ao5, ao12 and ao100. Works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <a href="/privacy/cube-timer/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Dice Roller: Virtual Dice App</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A virtual dice roller for board games and tabletop RPGs: roll 1 to 10 dice from D4 to D20 with a tap or a shake, hold dice and re-roll the rest, and check fair statistics. Works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/dice-roller/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Random Name Picker &amp; Draw Lots</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A random name picker for classes, offices and parties: type the names once, then draw with a ladder (amidakuji), paper lots or a roulette wheel to assign roles, set an order or pick one person. Works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/amidakuji/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Hit and Blow - Bulls and Cows</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>A number-guessing game based on Hit and Blow (Bulls and Cows): crack a secret code of digits or colors alone, against the phone, or with a friend on one device. No time limit, works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <a href="/privacy/hit-and-blow/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Lock Screen Calendar &amp; To-Do</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>Puts a monthly calendar and today&#x27;s events and to-dos on your lock screen, and redraws it every day by itself. Works offline.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.tidyowl.lock.screen.calendar">Get it on Google Play</a> · <a href="/privacy/lockscreen-calendar/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Contraction Timer &amp; Tracker</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A one-button contraction timer. Tap when a contraction starts and when it eases, see the length and the time between contractions, and share the record. No account, works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/contraction-timer/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Mafia Party Game - Narrator</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>A phone-as-narrator for Mafia and Werewolf nights with friends. Pass the phone to deal secret roles, then let it read the night aloud while everyone keeps their eyes closed. No account, works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <a href="/privacy/mafia-party/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Medication Reminder &amp; Tracker</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>A simple medication reminder and dose tracker: set your schedule, get a notification at each dose and mark it taken, snoozed or skipped, then share a PDF report with your doctor or pharmacist. Works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <a href="/privacy/medication-reminder/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Tangram Puzzle for Adults</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A classic seven-piece tangram puzzle with 120 shapes in six packs. Drag the pieces into the shadow, tap to rotate, and play offline with no account.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/tangram/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Breastfeeding Tracker &amp; Timer</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A one-handed log for newborn care: time breastfeeding on each side and note bottles, diapers, sleep and pumping. No account, and your log stays on your phone.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/baby-tracker/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Trace Drawing &amp; Light Box</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>Trace a photo or line drawing onto real paper: see it over your phone&#x27;s camera view, or lay the paper on the screen as a light box. No account, and your photos stay on your phone.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/trace-drawing/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Yatzy - Offline Dice Game</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>An offline Yatzy dice game: play against the computer, pass one phone among up to 6 players, or keep score for your real dice.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/yams-dice/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Four in a Row - 2 Player Game</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>A four in a row board game that works offline: play the computer on four levels, starting from a true beginner level, or play a friend on one phone, and see why you lost.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/four-in-a-row/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Japanese Flick Typing Practice</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>Japanese flick typing practice with no time limit: learn the 12-key kana layout from single characters to short sentences, using the keyboard already on your phone. Works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/flick-typing/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Sevens Card Game: Fan Tan</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>Play Sevens (Fan Tan) offline against 3 computer players, with truly random deals you can check and house rules you can switch on or off.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/shichinarabe/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Hanafuda</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>A Japanese Koi-Koi card game against the computer, offline. Shuffles are truly random and every yaku rule is shown in the game; you watch a video only when you choose to.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <a href="/privacy/hanafuda/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Cat Games for Cats: Toy Mouse</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>Prey that moves on your screen for your cat to chase: a mouse, a fish, a laser dot and more. Works offline, and no ads play while your cat is playing.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/cat-games/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Stop Motion Animation Camera</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>Make stop-motion movies one photo at a time: see the last frame while you line up the next, then save an MP4 or GIF. No account, and your movies stay on your phone.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/stop-motion/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Floor Plan Maker: Room Layout</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>Draw your rooms to scale from real measurements, drop in your own furniture and see whether it fits: the app points out blocked doors and walkways. No account, works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/floor-plan/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Imposter Game Offline: Party</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>A party word game for one phone and 3 to 12 friends: everyone sees the secret word except the imposter, then you talk, vote and find out who was bluffing. No account, works offline.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <a href="/privacy/imposter-game/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Frequency Analyzer: Hz &amp; Notes</h3>
-<p class="badges"><span class="badge">Android</span><span class="badge">iOS</span></p>
-<p>See which frequencies a sound is made of, live from the microphone or from an audio file, with the strongest one shown in hertz and as a note.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <span class="chip">Coming soon to the App Store</span> · <a href="/privacy/frequency-analyzer/">Privacy policy</a></p>
-</div><div class="card">
-<h3>Sheet Music Maker &amp; Notation</h3>
-<p class="badges"><span class="badge">Android</span></p>
-<p>Write sheet music on your phone by tapping notes onto the staff, hear it played back, and export it as a PDF, MIDI or MusicXML file.</p>
-<p><span class="chip">Coming soon to Google Play</span> · <a href="/privacy/music-notation/">Privacy policy</a></p>
-</div>
-<h2>Contact</h2>
-<p>Questions, bug reports or privacy requests: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a></p>
-<footer>© 2026 Tidyowl. Contact: <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a></footer>
-</main>
-</body>
-</html>
+@font-face{font-family:Gabarito;src:url(/assets/Gabarito-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--brand:#0D4A43;--bg:#FBFAF0;--ink:#0E2E29;--muted:#4C655F;--line:#DDE3D6;--link:#0D4A43;--btn:#0D4A43;--btnt:#F8F5DC}
+@media(prefers-color-scheme:dark){:root{--bg:#0A2B27;--ink:#F8F5DC;--muted:#A9C7BC;--line:#1F4F48;--link:#83E4B9;--btn:#83E4B9;--btnt:#0E2E29}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}h1,h2,h3,.btn,.cta,.name,nav{font-family:Gabarito,system-ui,sans-serif}a{color:var(--link);text-underline-offset:3px}:focus-visible{outline:3px solid #FFD361;outline-offset:3px;border-radius:8px}
+.hero{background:var(--brand);color:#F8F5DC;overflow:hidden}header.w{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}.name{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.4rem;color:inherit;text-decoration:none}.name svg{width:44px;height:44px}
+nav{display:flex;gap:4px}nav a{color:#F8F5DC;text-decoration:none;font-weight:600;padding:10px 12px;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:1.05fr 1fr;gap:24px;align-items:end}.say{align-self:center;padding:32px 0 72px}h1{font-weight:800;font-size:clamp(2.5rem,5.6vw,4.3rem);line-height:1.04;letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance}.say p{font-size:1.18rem;max-width:30em;margin:0 0 28px;color:#D5EBDD}
+.cta{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:12px;background:#FFD361;color:#0E2E29;font-weight:800;font-size:1.12rem;text-decoration:none}.cta:hover{background:#FFE08F}
+.dragon{position:relative;display:block;border:0;background:none;padding:0;width:100%;cursor:pointer;margin-bottom:-22px;-webkit-tap-highlight-color:transparent}.dragon svg{display:block;width:100%;height:auto}.awake{position:absolute;inset:0;opacity:0}.dragon.on .awake{opacity:1}.dragon.on .asleep{opacity:0}
+.bub,.spark,.coin,.star{transform-box:fill-box}.coin{transform-origin:40.4% 50%}.star{transform-origin:50% 50%}.bub{transform-origin:41.9% 100%}.spark{transform-origin:0% 100%}
+.asleep .bub{animation:snore 4s ease-in-out infinite}.asleep .spark{animation:spark 4s ease-out infinite}.dragon.on .awake .bub{animation:pop .3s ease-out}
+.dragon.on .coin{animation:flip 1.5s ease-in-out .1s infinite}.dragon.on .star{animation:twinkle 1.5s ease-in-out infinite}
+@keyframes snore{0%,100%{transform:scale(.8) rotate(-2deg)}50%,58%{transform:scale(1) rotate(0)}}
+@keyframes spark{0%,40%{opacity:0;transform:scale(.4)}50%,60%{opacity:1;transform:scale(1)}72%,100%{opacity:0;transform:scale(1.1)}}
+@keyframes flip{0%,50%,100%{transform:scaleX(1)}25%{transform:scaleX(.07)}}
+@keyframes twinkle{0%,100%{transform:scale(1)}30%{transform:scale(.45) rotate(45deg)}65%{transform:scale(1.25) rotate(90deg)}}
+@keyframes pop{0%{transform:scale(.88)}60%{transform:scale(1.05)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.asleep .bub,.asleep .spark,.dragon.on .awake .bub,.dragon.on .coin,.dragon.on .star{animation:none}html{scroll-behavior:auto}}
+section{padding:56px 0 8px}h2{font-weight:800;font-size:2rem;line-height:1.2;margin:0 0 20px}ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:44px 28px}li{display:flex;flex-direction:column}
+.poster{display:block;border-radius:16px;overflow:hidden}.poster img{display:block;width:100%;height:auto;transition:transform .35s ease}.poster:hover img{transform:scale(1.025)}h3{font-weight:800;font-size:1.35rem;line-height:1.2;margin:16px 0 4px}li p{margin:0 0 14px;color:var(--muted);max-width:38em}
+.go{display:flex;align-items:center;gap:8px;margin-top:auto}.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--btn);color:var(--btnt);font-weight:700;text-decoration:none}.btn:hover{filter:brightness(1.12)}.pv{min-height:44px;display:inline-flex;align-items:center;padding:0 10px;font-size:.95rem}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted)}footer .w{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}footer p{margin:0}
+@media(max-width:720px){.top{grid-template-columns:1fr;gap:0}.say{padding:20px 0 24px}.say p{font-size:1.06rem}.dragon{width:min(100%,400px);margin:0 auto -14px}ul{grid-template-columns:1fr;gap:36px}nav a{padding:10px 8px}section{padding-top:44px}.name span{font-size:1.25rem}}
+@media(max-width:400px){.name{gap:6px}.name svg{width:38px;height:38px}.name span{font-size:1.12rem}nav{gap:0;margin-right:-7px}nav a{padding:10px 7px;font-size:.97rem}}
+</style></head><body>
+<div class="hero"><header class="w"><a class="name" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="40" height="40" aria-hidden="true"><rect width="512" height="512" fill="#0D4A43"/><g transform="translate(-18.06 7.28) scale(0.3960)"><path d="M560 620C566 548 574 502 594 464C600 452 612 450 626 458C650 470 668 484 696 506Z" fill="#FF93AB"/><path d="M473 660C472 620 474 590 480 566C484 554 494 552 508 555C530 558 552 566 580 576L560 640Z" fill="#FF93AB"/><path d="M1030 642C1090 637 1130 652 1170 674C1180 680 1182 686 1176 696C1156 734 1128 760 1090 786Z" fill="#FF93AB"/><path d="M1090 790C1144 804 1180 828 1210 856C1216 862 1216 868 1210 876C1186 908 1158 928 1112 950Z" fill="#FF93AB"/><path d="M1112 966C1150 984 1172 1006 1190 1026C1196 1034 1194 1040 1186 1046C1164 1066 1142 1080 1110 1096Z" fill="#FF93AB"/><path d="M694 498C712 398 794 292 984 293C930 326 886 370 864 412C842 436 832 452 824 476C780 470 740 476 695 498Z" fill="#F8F5DC"/><path d="M655 950C682 984 690 1006 690 1028C690 1076 652 1122 617 1148Q720 1166 830 1166L840 1050L760 960Z" fill="#A0EFC6"/><path d="M285 868L700 880L900 1000L880 1120L842 1166H818C826 1068 768 990 660 965C540 932 400 910 285 872Z" fill="#33997B"/><path d="M300 614C328 614 352 628 378 652C408 661 444 659 473 643C512 626 538 590 570 572C610 540 650 516 695 496C736 476 784 456 820 458C900 470 980 550 1009 600C1040 640 1072 712 1097 780C1118 850 1126 930 1125 1000C1124 1036 1122 1064 1118 1091C1040 1136 950 1160 842 1166C862 1110 852 1036 812 984C776 938 730 912 680 911C540 912 420 908 300 877C226 850 174 808 174 752C176 690 244 614 300 614Z" fill="#83E4B9"/><path d="M880 396C836 434 802 482 780 524C778 534 786 546 800 560C850 612 930 626 1009 600L996 560L920 400Z" fill="#0D4A43"/><path d="M818 536C860 430 950 320 1144 345C1050 396 1006 480 996 571C930 592 862 580 818 536Z" fill="#F8F5DC"/><g class="bub"><path d="M262 515C190 492 135 430 135 350C135 246 224 166 334 166C444 166 522 246 522 350C522 430 462 500 374 521C340 540 312 580 307 638Q296 632 286 636C292 600 296 540 262 515Z" fill="#FFD361"/><path d="M397 284C384 270 362 267 340 267C304 267 277 284 277 312C277 366 407 332 407 384C407 414 378 431 342 431C308 431 282 422 275 404" fill="none" stroke="#7F5A1A" stroke-width="51" stroke-linecap="round"/><rect x="309" y="216" width="43" height="50" rx="13" fill="#7F5A1A"/><rect x="322" y="434" width="42" height="50" rx="13" fill="#7F5A1A"/></g><path d="M262 660C258 640 280 632 302 636C328 642 342 662 340 680C336 688 328 682 324 676C314 664 296 660 284 668C274 674 264 670 262 660Z" fill="#07403A"/><path d="M575 674C574 658 588 656 600 668C650 694 712 684 748 648C760 638 774 640 773 656C760 694 712 723 658 723C612 722 578 702 575 674Z" fill="#07403A"/><path d="M208 766C300 792 370 814 440 811C496 808 548 796 582 770" fill="none" stroke="#33997B" stroke-width="22" stroke-linecap="round"/><path d="M547 758C570 742 606 752 608 786C606 802 598 808 590 804C586 790 586 780 578 768C566 768 552 768 547 758Z" fill="#33997B"/><path d="M238 787Q238 781 244 782L298 799Q303 801 301 806L268 862Q263 868 258 861Z" fill="#F8F5DC"/><path d="M376 820Q376 815 382 815L441 819Q447 820 446 826L410 888Q405 894 400 887Z" fill="#F8F5DC"/></g></svg><span>Napdrake</span></a><nav aria-label="Main"><a href="#games">Games</a><a href="#tools">Tools</a><a href="/privacy/">Privacy</a></nav></header>
+<div class="w top"><div class="say"><h1>Small apps and games that let you take it easy.</h1><p>Each one does one thing well and works offline. Ads are mostly short videos, and you choose when to watch.</p><a class="cta" href="#games">See what we made</a></div>
+<button class="dragon" type="button" aria-label="Poke the sleeping dragon"><svg class="asleep" viewBox="120 100 1110 1040" aria-hidden="true"><path d="M560 620C566 548 574 502 594 464C600 452 612 450 626 458C650 470 668 484 696 506Z" fill="#FF93AB"/><path d="M473 660C472 620 474 590 480 566C484 554 494 552 508 555C530 558 552 566 580 576L560 640Z" fill="#FF93AB"/><path d="M1030 642C1090 637 1130 652 1170 674C1180 680 1182 686 1176 696C1156 734 1128 760 1090 786Z" fill="#FF93AB"/><path d="M1090 790C1144 804 1180 828 1210 856C1216 862 1216 868 1210 876C1186 908 1158 928 1112 950Z" fill="#FF93AB"/><path d="M1112 966C1150 984 1172 1006 1190 1026C1196 1034 1194 1040 1186 1046C1164 1066 1142 1080 1110 1096Z" fill="#FF93AB"/><path d="M694 498C712 398 794 292 984 293C930 326 886 370 864 412C842 436 832 452 824 476C780 470 740 476 695 498Z" fill="#F8F5DC"/><path d="M655 950C682 984 690 1006 690 1028C690 1076 652 1122 617 1148Q720 1166 830 1166L840 1050L760 960Z" fill="#A0EFC6"/><path d="M285 868L700 880L900 1000L880 1120L842 1166H818C826 1068 768 990 660 965C540 932 400 910 285 872Z" fill="#33997B"/><path d="M300 614C328 614 352 628 378 652C408 661 444 659 473 643C512 626 538 590 570 572C610 540 650 516 695 496C736 476 784 456 820 458C900 470 980 550 1009 600C1040 640 1072 712 1097 780C1118 850 1126 930 1125 1000C1124 1036 1122 1064 1118 1091C1040 1136 950 1160 842 1166C862 1110 852 1036 812 984C776 938 730 912 680 911C540 912 420 908 300 877C226 850 174 808 174 752C176 690 244 614 300 614Z" fill="#83E4B9"/><path d="M880 396C836 434 802 482 780 524C778 534 786 546 800 560C850 612 930 626 1009 600L996 560L920 400Z" fill="#0D4A43"/><path d="M818 536C860 430 950 320 1144 345C1050 396 1006 480 996 571C930 592 862 580 818 536Z" fill="#F8F5DC"/><g class="bub"><path d="M262 515C190 492 135 430 135 350C135 246 224 166 334 166C444 166 522 246 522 350C522 430 462 500 374 521C340 540 312 580 307 638Q296 632 286 636C292 600 296 540 262 515Z" fill="#FFD361"/><path d="M397 284C384 270 362 267 340 267C304 267 277 284 277 312C277 366 407 332 407 384C407 414 378 431 342 431C308 431 282 422 275 404" fill="none" stroke="#7F5A1A" stroke-width="51" stroke-linecap="round"/><rect x="309" y="216" width="43" height="50" rx="13" fill="#7F5A1A"/><rect x="322" y="434" width="42" height="50" rx="13" fill="#7F5A1A"/><path d="M261 228C261 236 254 240 246 244C214 262 194 296 187 332C184 346 170 346 168 330C168 290 192 236 240 220C252 216 262 220 261 228Z" fill="#F8F5DC"/></g><path class="spark" d="M504 138L478 176M568 191L518 216" stroke="#FFD361" stroke-width="27" stroke-linecap="round"/><path d="M262 660C258 640 280 632 302 636C328 642 342 662 340 680C336 688 328 682 324 676C314 664 296 660 284 668C274 674 264 670 262 660Z" fill="#07403A"/><path d="M575 674C574 658 588 656 600 668C650 694 712 684 748 648C760 638 774 640 773 656C760 694 712 723 658 723C612 722 578 702 575 674Z" fill="#07403A"/><path d="M208 766C300 792 370 814 440 811C496 808 548 796 582 770" fill="none" stroke="#33997B" stroke-width="22" stroke-linecap="round"/><path d="M547 758C570 742 606 752 608 786C606 802 598 808 590 804C586 790 586 780 578 768C566 768 552 768 547 758Z" fill="#33997B"/><path d="M238 787Q238 781 244 782L298 799Q303 801 301 806L268 862Q263 868 258 861Z" fill="#F8F5DC"/><path d="M376 820Q376 815 382 815L441 819Q447 820 446 826L410 888Q405 894 400 887Z" fill="#F8F5DC"/><path d="M609 612C630 580 664 565 702 565C738 566 764 580 775 602C776 610 768 610 760 606C710 584 664 594 622 616C614 620 608 620 609 612Z" fill="#33997B"/><path d="M781 770C780 754 792 750 804 762C822 786 844 786 862 770C876 762 888 768 887 780C880 806 858 818 834 818C806 816 786 798 781 770Z" fill="#33997B"/><path d="M881 836C882 824 892 822 902 832C916 850 936 850 950 836C962 830 972 834 970 844C964 866 946 876 926 876C904 874 886 858 881 836Z" fill="#33997B"/><path d="M814 880C814 868 824 866 834 876C848 894 866 894 880 880C890 876 900 880 898 890C892 912 876 922 858 921C834 919 818 902 814 880Z" fill="#33997B"/></svg><svg class="awake" viewBox="120 100 1110 1040" aria-hidden="true"><path d="M560 620C566 548 574 502 594 464C600 452 612 450 626 458C650 470 668 484 696 506Z" fill="#FF93AB"/><path d="M473 660C472 620 474 590 480 566C484 554 494 552 508 555C530 558 552 566 580 576L560 640Z" fill="#FF93AB"/><path d="M1030 642C1090 637 1130 652 1170 674C1180 680 1182 686 1176 696C1156 734 1128 760 1090 786Z" fill="#FF93AB"/><path d="M1090 790C1144 804 1180 828 1210 856C1216 862 1216 868 1210 876C1186 908 1158 928 1112 950Z" fill="#FF93AB"/><path d="M1112 966C1150 984 1172 1006 1190 1026C1196 1034 1194 1040 1186 1046C1164 1066 1142 1080 1110 1096Z" fill="#FF93AB"/><path d="M694 498C712 398 794 292 984 293C930 326 886 370 864 412C842 436 832 452 824 476C780 470 740 476 695 498Z" fill="#F8F5DC"/><path d="M655 950C682 984 690 1006 690 1028C690 1076 652 1122 617 1148Q720 1166 830 1166L840 1050L760 960Z" fill="#A0EFC6"/><path d="M285 868L700 880L900 1000L880 1120L842 1166H818C826 1068 768 990 660 965C540 932 400 910 285 872Z" fill="#33997B"/><path d="M300 614C328 614 352 628 378 652C408 661 444 659 473 643C512 626 538 590 570 572C610 540 650 516 695 496C736 476 784 456 820 458C900 470 980 550 1009 600C1040 640 1072 712 1097 780C1118 850 1126 930 1125 1000C1124 1036 1122 1064 1118 1091C1040 1136 950 1160 842 1166C862 1110 852 1036 812 984C776 938 730 912 680 911C540 912 420 908 300 877C226 850 174 808 174 752C176 690 244 614 300 614Z" fill="#83E4B9"/><path d="M880 396C836 434 802 482 780 524C778 534 786 546 800 560C850 612 930 626 1009 600L996 560L920 400Z" fill="#0D4A43"/><path d="M818 536C860 430 950 320 1144 345C1050 396 1006 480 996 571C930 592 862 580 818 536Z" fill="#F8F5DC"/><g class="bub"><g class="coin"><path d="M258 500L282 626Q288 642 300 630L384 500Z" fill="#FFD361"/><ellipse cx="328" cy="350" rx="193" ry="184" fill="#FFD361"/><ellipse cx="328" cy="350" rx="165" ry="156" fill="none" stroke="#DDB04A" stroke-width="15"/><path d="M397 284C384 270 362 267 340 267C304 267 277 284 277 312C277 366 407 332 407 384C407 414 378 431 342 431C308 431 282 422 275 404" fill="none" stroke="#7F5A1A" stroke-width="51" stroke-linecap="round"/><rect x="309" y="216" width="43" height="50" rx="13" fill="#7F5A1A"/><rect x="322" y="434" width="42" height="50" rx="13" fill="#7F5A1A"/></g></g><path d="M262 660C258 640 280 632 302 636C328 642 342 662 340 680C336 688 328 682 324 676C314 664 296 660 284 668C274 674 264 670 262 660Z" fill="#07403A"/><path d="M590 704C640 678 704 664 764 670M662 700C702 714 730 744 742 784" fill="none" stroke="#07403A" stroke-width="35" stroke-linecap="round"/><g class="star"><path d="M1140 452Q1150 512 1206 524Q1150 536 1140 596Q1130 536 1074 524Q1130 512 1140 452Z" fill="#FFD361"/></g><path d="M208 766C300 792 370 814 440 811C496 808 548 796 582 770" fill="none" stroke="#33997B" stroke-width="22" stroke-linecap="round"/><path d="M547 758C570 742 606 752 608 786C606 802 598 808 590 804C586 790 586 780 578 768C566 768 552 768 547 758Z" fill="#33997B"/><path d="M238 787Q238 781 244 782L298 799Q303 801 301 806L268 862Q263 868 258 861Z" fill="#F8F5DC"/><path d="M376 820Q376 815 382 815L441 819Q447 820 446 826L410 888Q405 894 400 887Z" fill="#F8F5DC"/><path d="M609 612C630 580 664 565 702 565C738 566 764 580 775 602C776 610 768 610 760 606C710 584 664 594 622 616C614 620 608 620 609 612Z" fill="#33997B"/><path d="M781 770C780 754 792 750 804 762C822 786 844 786 862 770C876 762 888 768 887 780C880 806 858 818 834 818C806 816 786 798 781 770Z" fill="#33997B"/><path d="M881 836C882 824 892 822 902 832C916 850 936 850 950 836C962 830 972 834 970 844C964 866 946 876 926 876C904 874 886 858 881 836Z" fill="#33997B"/><path d="M814 880C814 868 824 866 834 876C848 894 866 894 880 880C890 876 900 880 898 890C892 912 876 922 858 921C834 919 818 902 814 880Z" fill="#33997B"/></svg></button></div></div>
+<main class="w"><section id="games"><h2>Games</h2><ul><li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.business.board.game&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/business-board.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>Business Board</h3><p>Buy, build and trade around a 40-space board, against the computer or friends on one phone.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.business.board.game&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get Business Board on Google Play">Get it on Google Play</a><a class="pv" href="/privacy/business-board/" aria-label="Business Board privacy policy">Privacy</a></div></li>
+<li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.mafia.werewolf.narrator&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/mafia-party.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>Mafia Party</h3><p>One phone deals the secret roles and narrates the night, so everyone gets to play.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.mafia.werewolf.narrator&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get Mafia Party on Google Play">Get it on Google Play</a><a class="pv" href="/privacy/mafia-party/" aria-label="Mafia Party privacy policy">Privacy</a></div></li>
+<li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.tangram.puzzle&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/tangram.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>Tangram</h3><p>Seven pieces, 120 shapes. Drag, tap to turn, and fill the shadow.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.tangram.puzzle&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get Tangram on Google Play">Get it on Google Play</a><a class="pv" href="/privacy/tangram/" aria-label="Tangram privacy policy">Privacy</a></div></li>
+<li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.weaving.game.puzzle&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/weaving-puzzle.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>Weaving Puzzle</h3><p>Swap threads on the loom until your cloth matches the pattern.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.weaving.game.puzzle&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get Weaving Puzzle on Google Play">Get it on Google Play</a><a class="pv" href="/games/privacy/weaving-puzzle/" aria-label="Weaving Puzzle privacy policy">Privacy</a></div></li>
+<li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.conveyor.mail.puzzle&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/mail-sorter.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>Postdock</h3><p>Draw conveyor belts and get every letter to the right truck on time.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.conveyor.mail.puzzle&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get Postdock on Google Play">Get it on Google Play</a><a class="pv" href="/games/privacy/mail-sorter/" aria-label="Postdock privacy policy">Privacy</a></div></li>
+<li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.daifugo.president.card&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/daifugo.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>President Card Game</h3><p>Daifugo against three computer players, with the house rules you grew up with.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.daifugo.president.card&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get President Card Game on Google Play">Get it on Google Play</a><a class="pv" href="/privacy/daifugo/" aria-label="President Card Game privacy policy">Privacy</a></div></li>
+</ul></section><section id="tools"><h2>Tools</h2><ul><li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.lock.screen.calendar&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/lockscreen-calendar.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>Lock Screen Calendar</h3><p>Your month, events and to-dos on the lock screen, redrawn every day.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.lock.screen.calendar&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get Lock Screen Calendar on Google Play">Get it on Google Play</a><a class="pv" href="/privacy/lockscreen-calendar/" aria-label="Lock Screen Calendar privacy policy">Privacy</a></div></li>
+<li><a class="poster" href="https://play.google.com/store/apps/details?id=com.tidyowl.reaction.time&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" tabindex="-1" aria-hidden="true"><img src="/assets/home/reaction-time.jpg" alt="" width="880" height="430" loading="lazy"></a><h3>Reaction Time</h3><p>Eight short tests that time your reflexes to the millisecond.</p><div class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tidyowl.reaction.time&amp;referrer=utm_source%3Dnapdrake_site%26utm_medium%3Dweb" aria-label="Get Reaction Time on Google Play">Get it on Google Play</a><a class="pv" href="/privacy/reaction-time/" aria-label="Reaction Time privacy policy">Privacy</a></div></li>
+</ul></section></main>
+<footer><div class="w"><p>Questions or bugs? <a href="mailto:stingstudiomedia@gmail.com">stingstudiomedia@gmail.com</a></p><p>© 2026 Napdrake, formerly TidyOwl. <a href="/privacy/">Privacy policies</a></p></div></footer>
+<script>const d=document.querySelector('.dragon');let t,over=false;const on=v=>{clearTimeout(t);d.classList.toggle('on',v)},mouse=f=>e=>{if(e.pointerType==='mouse')f()};
+d.addEventListener('pointerenter',mouse(()=>{over=true;on(true)}));d.addEventListener('pointerleave',mouse(()=>{over=false;on(false)}));
+d.addEventListener('click',()=>{on(true);if(!over)t=setTimeout(()=>on(false),1600)})</script>
+</body></html>
